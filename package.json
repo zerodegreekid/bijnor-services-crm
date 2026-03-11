@@ -23,7 +23,7 @@
     "git:log": "git log --oneline"
   },
   "dependencies": {
-    "hono": "^4.9.8"
+    "hono": "^4.12.7"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^4.20250923.0",
